@@ -1,6 +1,8 @@
 <div align="center">
 
 # NEXUM : The Agentic Universe
+
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
 ### *The Definitive Open-Source Directory & Architectural Standard for Autonomous AI Systems (2026 Edition)*
 
 <p align="center">
@@ -800,4 +802,3 @@ If you find NEXUM valuable, please consider **starring the repository** and shar
 ### Autonomous Agent Payments & Bounty Escrow Verification
 - **[DoomPay](https://github.com/doomsday-network/doom-pay)** - 3-line Stripe-style non-custodial crypto checkout SDK (`DoomPay.checkout()`) and REST transaction receipt verifier for autonomous agents (`DOOM` Layer-1 + `wDOOM` on Base Mainnet `8453`).
 - **[BountyGuard](https://github.com/doomsday-network/bounty-guard)** - Pre-flight GitHub bounty auditor and on-chain Proof-of-Escrow verification MCP server & CLI skill for autonomous coding agents.
-
